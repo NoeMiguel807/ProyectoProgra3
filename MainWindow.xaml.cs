@@ -80,22 +80,56 @@ namespace ProyectoProgra3A
                 ""
             );
 
-            if (userInput == "")
+            if (string.IsNullOrWhiteSpace(userInput))
+                return;
+
+            string celularInput = Microsoft.VisualBasic.Interaction.InputBox(
+                "Ingrese su número de celular:",
+                "Verificación",
+                ""
+            );
+
+            if (string.IsNullOrWhiteSpace(celularInput))
                 return;
 
             var ds = new BarberiaDataSet();
             usuariosAdapter.Fill(ds.Usuarios);
 
-            var u = ds.Usuarios.FirstOrDefault(x => x.NombreUsuario == userInput);
+            var u = ds.Usuarios.FirstOrDefault(x =>
+                x.NombreUsuario.Trim().ToLower() == userInput.Trim().ToLower()
+                && !x.IsTelefonoNull()
+                && x.Telefono.Trim().Replace(" ", "") ==
+                   celularInput.Trim().Replace(" ", "")
+            );
 
-            if (u != null)
+            if (u == null)
             {
-                MessageBox.Show("Su contraseña es: " + u.Contrasena);
+                MessageBox.Show("Datos incorrectos");
+                return;
             }
-            else
+
+            // NUEVA CONTRASEÑA
+            string nuevaPass = Microsoft.VisualBasic.Interaction.InputBox(
+                "Ingrese nueva contraseña:",
+                "Cambio de contraseña",
+                ""
+            );
+
+            if (string.IsNullOrWhiteSpace(nuevaPass))
+                return;
+
+            //VALIDACIONES
+            if (nuevaPass.Length < 6 || !nuevaPass.Any(char.IsUpper))
             {
-                MessageBox.Show("Usuario no encontrado");
+                MessageBox.Show("La contraseña debe tener mínimo 6 caracteres y al menos una mayúscula");
+                return;
             }
+
+            u.Contrasena = nuevaPass;
+
+            usuariosAdapter.Update(ds.Usuarios);
+
+            MessageBox.Show("Contraseña actualizada correctamente");
         }
     }
 }

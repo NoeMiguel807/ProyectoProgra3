@@ -185,7 +185,7 @@ namespace ProyectoProgra3A
                 CargarServicios();
         }
 
-        private void btnEliminarServicio_Click(object sender, RoutedEventArgs e)
+        private void btnToggleServicio_Click(object sender, RoutedEventArgs e)
         {
             if (dgServicios.SelectedItem == null)
             {
@@ -196,24 +196,6 @@ namespace ProyectoProgra3A
             dynamic row = dgServicios.SelectedItem;
             int id = row.IdServicio;
 
-            if (MessageBox.Show("¿Desactivar este servicio? (No se eliminará físicamente)", "Confirmar",
-                MessageBoxButton.YesNo) != MessageBoxResult.Yes)
-                return;
-
-            // 🔥 1. VERIFICAR CITAS PENDIENTES
-            citasAdapter.Fill(ds.Citas);
-
-            var citasPendientes = ds.Citas.Any(c =>
-                c.IdServicio == id &&
-                c.Estado == "Pendiente");
-
-            if (citasPendientes)
-            {
-                MessageBox.Show("No se puede desactivar. Existen citas pendientes con este servicio.");
-                return;
-            }
-
-            // 🔥 2. OBTENER SERVICIO DIRECTO DESDE BD (NO ds.Servicios)
             serviciosAdapter.Fill(ds.Servicios);
 
             var servicio = ds.Servicios.FirstOrDefault(s => s.IdServicio == id);
@@ -224,12 +206,66 @@ namespace ProyectoProgra3A
                 return;
             }
 
-            // 🔥 3. DESACTIVAR (SOFT DELETE)
-            servicio.Activo = false;
+            servicio.Activo = !servicio.Activo;
 
             serviciosAdapter.Update(ds.Servicios);
 
-            MessageBox.Show("Servicio desactivado correctamente");
+            MessageBox.Show(servicio.Activo ? "Servicio activado" : "Servicio desactivado");
+
+            CargarServicios();
+        }
+        private void btnEliminarFisicoServicio_Click(object sender, RoutedEventArgs e)
+        {
+            if (dgServicios.SelectedItem == null)
+            {
+                MessageBox.Show("Seleccione un servicio");
+                return;
+            }
+
+            dynamic row = dgServicios.SelectedItem;
+            int id = row.IdServicio;
+
+            if (MessageBox.Show("¿Eliminar definitivamente este servicio?", "Confirmar",
+                MessageBoxButton.YesNo) != MessageBoxResult.Yes)
+                return;
+
+            // CARGAR DATOS REALES
+            serviciosAdapter.Fill(ds.Servicios);
+
+            var servicio = ds.Servicios.FirstOrDefault(s => s.IdServicio == id);
+
+            if (servicio == null)
+            {
+                MessageBox.Show("Servicio no encontrado");
+                return;
+            }
+
+            // REGLA 1: debe estar inactivo
+            if (servicio.Activo)
+            {
+                MessageBox.Show("No se puede eliminar un servicio activo");
+                return;
+            }
+
+            // REGLA 2: sin citas pendientes
+            citasAdapter.Fill(ds.Citas);
+
+            bool tieneCitas = ds.Citas.Any(c =>
+                c.IdServicio == id &&
+                c.Estado == "Pendiente");
+
+            if (tieneCitas)
+            {
+                MessageBox.Show("No se puede eliminar. Tiene citas pendientes.");
+                return;
+            }
+
+            //ELIMINACIÓN REAL 
+            servicio.Delete();
+
+            serviciosAdapter.Update(ds.Servicios);
+
+            MessageBox.Show("Servicio eliminado definitivamente");
 
             CargarServicios();
         }

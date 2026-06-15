@@ -9,6 +9,10 @@ namespace ProyectoProgra3A
     {
         private BarberiaDataSetTableAdapters.CitasTableAdapter citasAdapter =
             new BarberiaDataSetTableAdapters.CitasTableAdapter();
+        private BarberiaDataSetTableAdapters.UsuariosTableAdapter usuariosAdapter =
+            new BarberiaDataSetTableAdapters.UsuariosTableAdapter();
+        private BarberiaDataSetTableAdapters.ServiciosTableAdapter serviciosAdapter =
+            new BarberiaDataSetTableAdapters.ServiciosTableAdapter();
 
         private BarberiaDataSet ds = new BarberiaDataSet();
         private int idCita;
@@ -32,6 +36,8 @@ namespace ProyectoProgra3A
         private void CargarCita()
         {
             citasAdapter.Fill(ds.Citas);
+            usuariosAdapter.Fill(ds.Usuarios);
+            serviciosAdapter.Fill(ds.Servicios);
 
             var cita = ds.Citas.FirstOrDefault(c => c.IdCita == idCita);
 
@@ -46,10 +52,14 @@ namespace ProyectoProgra3A
             cmbEstado.Text = cita.Estado;
             txtNota.Text = cita.IsNotaNull() ? "Sin notas" : cita.Nota;
 
-            // datos simples sin JOIN (más limpio y típico estudiante)
-            txtCliente.Text = cita.IdCliente.ToString();
-            txtBarbero.Text = cita.IdBarbero.ToString();
-            txtServicio.Text = cita.IdServicio.ToString();
+
+            var cliente = ds.Usuarios.FirstOrDefault(u => u.IdUsuario == cita.IdCliente);
+            var barbero = ds.Usuarios.FirstOrDefault(u => u.IdUsuario == cita.IdBarbero);
+            var servicio = ds.Servicios.FirstOrDefault(s => s.IdServicio == cita.IdServicio);
+
+            txtCliente.Text = cliente != null ? cliente.NombreCompleto : "Desconocido";
+            txtBarbero.Text = barbero != null ? barbero.NombreCompleto : "Desconocido";
+            txtServicio.Text = servicio != null ? servicio.NombreServicio : "Desconocido"; ;
         }
 
         // GUARDAR 

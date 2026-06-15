@@ -94,9 +94,18 @@
                                 Width="140" Height="35" Margin="10,0"
                                 Background="#CC9966" Foreground="White"
                                 Click="btnEditarServicio_Click"/>
-                        <Button x:Name="btnEliminarServicio" Content="🗑️ Eliminar Servicio" 
-                                Width="150" Height="35" Background="#CC6666" 
-                                Foreground="White" Click="btnEliminarServicio_Click"/>
+                        <Button x:Name="btnToggleServicio"
+                                Content="🔘 Activar/Desactivar"
+                                Width="140" Height="35" 
+                                Background="#CC9966"
+                                Foreground="White"
+                                Click="btnToggleServicio_Click"/>
+                        <Button x:Name="btnEliminarFisicoServicio"
+                                Content="🗑️ Eliminar"
+                                Width="140" Height="35" Margin="10,0"
+                                Background="#CC6666"
+                                Foreground="White"
+                                Click="btnEliminarFisicoServicio_Click"/>
                     </StackPanel>
 
                     <!-- Tabla de servicios -->

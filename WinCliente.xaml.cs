@@ -203,42 +203,41 @@ namespace ProyectoProgra3A
 
         private void btnCancelarCita_Click(object sender, RoutedEventArgs e)
         {
-            if (dgMisCitas.SelectedItem is DataRowView row)
-            {
-                int idCita = Convert.ToInt32(row["IdCita"]);
-
-                if (MessageBox.Show("¿Cancelar esta cita?", "Confirmar",
-                    MessageBoxButton.YesNo) != MessageBoxResult.Yes)
-                    return;
-
-                var dsTemp = new BarberiaDataSet();
-                citasAdapter.Fill(dsTemp.Citas);
-
-                var cita = dsTemp.Citas.FirstOrDefault(c => c.IdCita == idCita);
-
-                if (cita == null)
-                {
-                    MessageBox.Show("Cita no encontrada");
-                    return;
-                }
-
-                if (cita.Estado != "Pendiente")
-                {
-                    MessageBox.Show("Solo se pueden cancelar citas en estado PENDIENTE");
-                    return;
-                }
-
-                cita.Estado = "Cancelada";
-                citasAdapter.Update(dsTemp.Citas);
-
-                MessageBox.Show("Cita cancelada correctamente");
-
-                CargarMisCitas();
-            }
-            else
+            if (dgMisCitas.SelectedItem == null)
             {
                 MessageBox.Show("Seleccione una cita");
+                return;
             }
+
+            dynamic row = dgMisCitas.SelectedItem;
+            int idCita = row.IdCita;
+
+            if (MessageBox.Show("¿Cancelar esta cita?", "Confirmar",
+                MessageBoxButton.YesNo) != MessageBoxResult.Yes)
+                return;
+
+            citasAdapter.Fill(ds.Citas);
+
+            var cita = ds.Citas.FirstOrDefault(c => c.IdCita == idCita);
+
+            if (cita == null)
+            {
+                MessageBox.Show("Cita no encontrada");
+                return;
+            }
+
+            if (cita.Estado != "Pendiente")
+            {
+                MessageBox.Show("Solo se pueden cancelar citas en estado PENDIENTE");
+                return;
+            }
+
+            cita.Estado = "Cancelada";
+            citasAdapter.Update(ds.Citas);
+
+            MessageBox.Show("Cita cancelada correctamente");
+
+            CargarMisCitas();
         }
 
         private void btnRefrescar_Click(object sender, RoutedEventArgs e)

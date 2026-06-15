@@ -8,6 +8,7 @@ namespace ProyectoProgra3A
     public partial class VentanaDetalleUsuario : Window
     {
         private int idUsuario;
+
         private BarberiaDataSetTableAdapters.UsuariosTableAdapter usuariosAdapter =
             new BarberiaDataSetTableAdapters.UsuariosTableAdapter();
 
@@ -41,18 +42,17 @@ namespace ProyectoProgra3A
 
             txtUsuario.Text = user.NombreUsuario;
             txtNombre.Text = user.NombreCompleto;
+
             txtEmail.Text = user.IsEmailNull() ? "Sin correo" : user.Email;
             txtTelefono.Text = user.IsTelefonoNull() ? "Sin teléfono" : user.Telefono;
+
             txtRol.Text = rol != null ? rol.NombreRol : "Sin rol";
             txtEstado.Text = user.Activo ? "Activo" : "Desactivado";
         }
 
         private void btnEditar_Click(object sender, RoutedEventArgs e)
         {
-            VentanaEditarUsuario ventana = new VentanaEditarUsuario(idUsuario);
-            ventana.ShowDialog();
-
-            // recargar datos después de editar
+            new VentanaEditarUsuario(idUsuario).ShowDialog();
             CargarDatos();
         }
 
