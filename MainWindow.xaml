@@ -1,0 +1,215 @@
+﻿<Window x:Class="ProyectoProgra3A.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ProyectoProgra3A"
+        mc:Ignorable="d"
+        Title="The Barber Broz - Inicio de Sesión" 
+        Height="650" 
+        Width="1000"
+        WindowStartupLocation="CenterScreen"
+        WindowStyle="SingleBorderWindow"
+        AllowsTransparency="False"
+        Background="#050A30">
+
+    <!-- Fondo general Off-Navy -->
+    <Border Background="#050A30" CornerRadius="20">
+        <Grid>
+
+            <!-- Panel Izquierdo -->
+            <Grid Grid.Column="0" VerticalAlignment="Stretch" HorizontalAlignment="Left" Width="450">
+
+                <Grid Background="#0A0A0A">
+
+
+                    <Image Source="/imagenes/fondo2.jpeg" 
+                           Stretch="UniformToFill"
+                           HorizontalAlignment="Stretch"
+                           VerticalAlignment="Stretch"/>
+
+                    <Border Background="#050A30" Opacity="0.75" 
+                            BorderBrush="#050A30" BorderThickness="0,0,1,0">
+
+                        <StackPanel Margin="40" VerticalAlignment="Center">
+
+                            <Border Width="100" Height="100" CornerRadius="50" 
+                                    Background="#0D0A06" BorderBrush="#785D32" BorderThickness="2" 
+                                    Margin="0,0,0,25"
+                                    HorizontalAlignment="Center">
+                                <Image Source="imagenes/logo.jpeg" 
+                                       Width="80" Height="80"
+                                       Stretch="UniformToFill">
+                                    <Image.Clip>
+                                        <EllipseGeometry Center="40,40" RadiusX="40" RadiusY="40"/>
+                                    </Image.Clip>
+                                </Image>
+                            </Border>
+
+                            <!-- Título -->
+                            <TextBlock Text="THE BARBER BROZ" 
+                                       FontSize="28" FontWeight="Bold" 
+                                       Foreground="#785D32" 
+                                       HorizontalAlignment="Center"/>
+                            <TextBlock Text="BARBER SHOP" 
+                                       FontSize="14" 
+                                       Foreground="#E8D9C4" 
+                                       Opacity="0.6"
+                                       HorizontalAlignment="Center" 
+                                       Margin="0,5,0,0"/>
+
+                            <Line X1="0" Y1="0" X2="250" Y2="0" 
+                                  Stroke="#785D32" StrokeThickness="1" 
+                                  Margin="0,25,0,20"/>
+
+                            <!-- Servicios -->
+                            <TextBlock Text="SERVICIOS" 
+                                       FontSize="16" FontWeight="Bold" 
+                                       Foreground="#785D32" 
+                                       HorizontalAlignment="Center"
+                                       Margin="0,0,0,15"/>
+
+                            <TextBlock Text="• Corte clásico" Foreground="#E8D9C4" FontSize="13" Margin="0,5"/>
+                            <TextBlock Text="• Recorte de barba" Foreground="#E8D9C4" FontSize="13" Margin="0,5"/>
+                            <TextBlock Text="• Barba con color" Foreground="#E8D9C4" FontSize="13" Margin="0,5"/>
+                            <TextBlock Text="• Permanente / Ondulación" Foreground="#E8D9C4" FontSize="13" Margin="0,5"/>
+                            <TextBlock Text="• Corte con diseño" Foreground="#E8D9C4" FontSize="13" Margin="0,5"/>
+                            <TextBlock Text="• Tinte de cabello" Foreground="#E8D9C4" FontSize="13" Margin="0,5"/>
+
+                            <!-- Horario -->
+                            <Line X1="0" Y1="0" X2="250" Y2="0" 
+                                  Stroke="#785D32" StrokeThickness="1" 
+                                  Margin="0,20,0,15"/>
+
+                            <TextBlock Text="HORARIO" 
+                                       FontSize="13" FontWeight="Bold" 
+                                       Foreground="#785D32" 
+                                       HorizontalAlignment="Center"
+                                       Margin="0,0,0,8"/>
+                            <TextBlock Text="Lun - Vie: 9:00 - 20:00" 
+                                       FontSize="11" 
+                                       Foreground="#E8D9C4" 
+                                       Opacity="0.7"
+                                       HorizontalAlignment="Center"/>
+                            <TextBlock Text="Sáb: 10:00 - 18:00" 
+                                       FontSize="11" 
+                                       Foreground="#E8D9C4" 
+                                       Opacity="0.7"
+                                       HorizontalAlignment="Center"/>
+                            <TextBlock Text="Dom: Cerrado" 
+                                       FontSize="11" 
+                                       Foreground="#E8D9C4" 
+                                       Opacity="0.3"
+                                       HorizontalAlignment="Center"/>
+                        </StackPanel>
+                    </Border>
+                </Grid>
+            </Grid>
+
+            <!-- Panel Derecho - Formulario Login -->
+            <Grid HorizontalAlignment="Right" VerticalAlignment="Center" Width="450" Margin="0,0,40,0">
+                <Border Background="#0D1840" CornerRadius="15" Padding="35"
+                        BorderBrush="#785D32" BorderThickness="1">
+                    <StackPanel>
+
+                        <TextBlock Text="✂️" FontSize="40" HorizontalAlignment="Center" Foreground="#785D32" Margin="0,0,0,15"/>
+
+                        <TextBlock Text="BIENVENIDO" 
+                                   FontSize="22" FontWeight="Bold" 
+                                   Foreground="#785D32" 
+                                   HorizontalAlignment="Center"/>
+                        <TextBlock Text="INICIAR SESIÓN" 
+                                   FontSize="14" 
+                                   Foreground="#E8D9C4" 
+                                   Opacity="0.7"
+                                   HorizontalAlignment="Center" 
+                                   Margin="0,5,0,35"/>
+
+                        <!-- Campo Usuario -->
+                        <TextBlock Text="USUARIO" Foreground="#785D32" FontWeight="Bold" Margin="0,0,0,5" FontSize="12"/>
+                        <TextBox x:Name="txtUsuario" 
+                                 Height="45" 
+                                 FontSize="14"
+                                 Background="#E8D9C4"
+                                 Foreground="#3E160C"
+                                 BorderBrush="#785D32"
+                                 BorderThickness="1"
+                                 Padding="12"/>
+
+                        <!-- Campo Contraseña -->
+                        <TextBlock Text="CONTRASEÑA" Foreground="#785D32" FontWeight="Bold" Margin="0,25,0,5" FontSize="12"/>
+                        <PasswordBox x:Name="txtPassword" 
+                                     Height="45" 
+                                     FontSize="14"
+                                     Background="#E8D9C4"
+                                     Foreground="#3E160C"
+                                     BorderBrush="#785D32"
+                                     BorderThickness="1"
+                                     Padding="12"/>
+
+                        <!-- Botones -->
+                        <StackPanel Orientation="Horizontal" 
+                                    HorizontalAlignment="Center" 
+                                    Margin="0,40,0,0">
+
+                            <Button x:Name="btnAceptar" 
+                                    Content="INGRESAR" 
+                                    Background="#785D32" 
+                                    Foreground="#E8D9C4"
+                                    FontWeight="Bold"
+                                    Width="150"
+                                    Height="45"
+                                    FontSize="14"
+                                    Click="btnAceptar_Click"
+                                    Cursor="Hand">
+                                <Button.Resources>
+                                    <Style TargetType="Border">
+                                        <Setter Property="CornerRadius" Value="8"/>
+                                    </Style>
+                                </Button.Resources>
+                            </Button>
+
+                            <Button x:Name="btnRegistrate" 
+                                    Content="REGÍSTRATE" 
+                                    Background="Transparent" 
+                                    Foreground="#785D32"
+                                    FontWeight="Bold"
+                                    Width="150"
+                                    Height="45"
+                                    FontSize="14"
+                                    BorderBrush="#785D32"
+                                    BorderThickness="1"
+                                    Click="btnRegistrate_Click"
+                                    Cursor="Hand">
+                                <Button.Resources>
+                                    <Style TargetType="Border">
+                                        <Setter Property="CornerRadius" Value="8"/>
+                                    </Style>
+                                </Button.Resources>
+                            </Button>
+                        </StackPanel>
+
+                        <!-- Olvidé contraseña -->
+                        <TextBlock Text="¿Olvidaste tu contraseña?" 
+                                   FontSize="12" 
+                                   Foreground="#785D32" 
+                                   HorizontalAlignment="Center"
+                                   Cursor="Hand"
+                                   Margin="0,30,0,0"
+                                   TextDecorations="Underline"
+                                   MouseLeftButtonDown="txtOlvidarPass_MouseLeftButtonDown"/>
+
+                        <!-- Mensaje de error -->
+                        <TextBlock x:Name="lblMensaje" 
+                                   Text="" 
+                                   Foreground="#CC6666" 
+                                   HorizontalAlignment="Center" 
+                                   Margin="0,25,0,0"
+                                   FontSize="12"/>
+                    </StackPanel>
+                </Border>
+            </Grid>
+
+        </Grid>
+    </Border>
+</Window>

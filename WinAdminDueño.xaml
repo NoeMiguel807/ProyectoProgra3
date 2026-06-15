@@ -1,0 +1,186 @@
+﻿<Window x:Class="ProyectoProgra3A.WinAdminDueño"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="The Barber Broz - Dueño" 
+        Height="650" 
+        Width="1000"
+        WindowStartupLocation="CenterScreen">
+
+    <!-- Fondo con imagen -->
+    <Window.Background>
+        <ImageBrush ImageSource="/imagenes/fondo2.jpeg" Opacity="0.3"/>
+    </Window.Background>
+
+    <Grid Margin="10" Background="#050a30" Opacity="0.5">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Título -->
+        <TextBlock Grid.Row="0" 
+                   Text="PANEL DEL DUEÑO" 
+                   FontSize="24" 
+                   FontWeight="Bold" 
+                   Foreground="#785d32" 
+                   HorizontalAlignment="Center"
+                   Margin="0,10"/>
+
+        <!-- Pestañas -->
+        <TabControl Grid.Row="1" Margin="0,10" Background="#050a30">
+
+            <!-- ========== PESTAÑA USUARIOS ========== -->
+            <TabItem Header="👥 Usuarios" Background="#050a30">
+                <Grid Background="#050a30" Margin="10">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+
+                    <!-- Botones -->
+                    <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                        <Button x:Name="btnNuevoBarbero" Content="➕ Nuevo Barbero" 
+                                Width="140" Height="35" Background="#4A7C9C" 
+                                Foreground="White" Click="btnNuevoBarbero_Click"/>
+                        <Button x:Name="btnNuevoCliente" Content="👤 Nuevo Cliente" 
+                                Width="140" Height="35" Margin="10,0"
+                                Background="#4A7C9C" Foreground="White"
+                                Click="btnNuevoCliente_Click"/>
+                        <Button x:Name="btnActivarUsuario" Content="🔘 Activar/Desactivar" 
+                                Width="150" Height="35" Background="#CC9966" 
+                                Foreground="White" Click="btnActivarUsuario_Click"/>
+                        <Button x:Name="btnRefrescar" Content="🔄 Refrescar" 
+                                Width="120" Height="35" Background="#666666" 
+                                Foreground="White" Click="btnRefrescar_Click"/>
+                    </StackPanel>
+
+                    <!-- Tabla de usuarios -->
+                    <DataGrid x:Name="dgUsuarios" Grid.Row="1"
+                              AutoGenerateColumns="True" 
+                              IsReadOnly="True" 
+                              SelectionMode="Single"
+                              MouseDoubleClick="dgUsuarios_MouseDoubleClick"
+                              Background="#050a30"
+                              Foreground="White"
+                              RowBackground="#050a30"
+                              AlternatingRowBackground="#050a30"
+                              BorderBrush="#050a30"
+                              BorderThickness="1"
+                              FontSize="12"
+                              HeadersVisibility="Column">
+                        <DataGrid.Resources>
+                            <SolidColorBrush x:Key="{x:Static SystemColors.ControlBrushKey}" Color="#0D2B4A"/>
+                            <SolidColorBrush x:Key="{x:Static SystemColors.ControlTextBrushKey}" Color="White"/>
+                        </DataGrid.Resources>
+                    </DataGrid>
+                </Grid>
+            </TabItem>
+
+            <!-- ========== PESTAÑA SERVICIOS ========== -->
+            <TabItem Header="✂️ Servicios" Background="#0c1137">
+                <Grid Background="#0c1137" Margin="10">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+
+                    <!-- Botones -->
+                    <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                        <Button x:Name="btnNuevoServicio" Content="➕ Nuevo Servicio" 
+                                Width="140" Height="35" Background="#4A7C9C" 
+                                Foreground="White" Click="btnNuevoServicio_Click"/>
+                        <Button x:Name="btnEditarServicio" Content="✏️ Editar Servicio" 
+                                Width="140" Height="35" Margin="10,0"
+                                Background="#CC9966" Foreground="White"
+                                Click="btnEditarServicio_Click"/>
+                        <Button x:Name="btnEliminarServicio" Content="🗑️ Eliminar Servicio" 
+                                Width="150" Height="35" Background="#CC6666" 
+                                Foreground="White" Click="btnEliminarServicio_Click"/>
+                    </StackPanel>
+
+                    <!-- Tabla de servicios -->
+                    <DataGrid x:Name="dgServicios" Grid.Row="1"
+                              AutoGenerateColumns="True" 
+                              IsReadOnly="True" 
+                              SelectionMode="Single"
+                              Background="#050a30"
+                              Foreground="White"
+                              RowBackground="#050a30"
+                              AlternatingRowBackground="#050a30"
+                              BorderBrush="#4A7C9C"
+                              BorderThickness="1"
+                              FontSize="12"/>
+                </Grid>
+            </TabItem>
+
+            <!-- ========== PESTAÑA CITAS ========== -->
+            <TabItem Header="📅 Citas" Background="#0c1137">
+                <Grid Background="#0D2B4A" Margin="10">
+                    <DataGrid x:Name="dgCitas" 
+                              AutoGenerateColumns="True" 
+                              IsReadOnly="True"
+                              Background="#0A1C3A"
+                              Foreground="White"
+                              SelectionMode="Single"
+                              MouseDoubleClick="dgCitas_MouseDoubleClick"
+                              AlternatingRowBackground="#050a30"
+                              BorderBrush="#4A7C9C"
+                              BorderThickness="1"
+                              FontSize="12"/>
+                </Grid>
+            </TabItem>
+
+            <!-- ========== PESTAÑA REPORTES ========== -->
+            <TabItem Header="📊 Reportes" Background="#0c1137">
+                <Grid Background="#0c1137" Margin="10">
+
+                    <StackPanel HorizontalAlignment="Center"
+                    VerticalAlignment="Center"
+                    Width="300">
+
+                        <TextBlock Text="REPORTES DEL SISTEMA"
+                       Foreground="White"
+                       FontSize="18"
+                       FontWeight="Bold"
+                       HorizontalAlignment="Center"
+                       Margin="0,0,0,20"/>
+
+                        <Button Content="📅 Citas del mes"
+                    Width="220" Height="45"
+                    Margin="0,5"
+                    FontSize="14"
+                    Background="#4A7C9C"
+                    Foreground="White"
+                    Click="btnCitasMes_Click"/>
+
+                        <Button Content="👤 Cliente frecuente"
+                    Width="220" Height="45"
+                    Margin="0,5"
+                    FontSize="14"
+                    Background="#4A7C9C"
+                    Foreground="White"
+                    Click="btnClienteFrecuente_Click"/>
+
+                        <Button Content="💈 Barbero más ocupado"
+                    Width="220" Height="45"
+                    Margin="0,5"
+                    FontSize="14"
+                    Background="#4A7C9C"
+                    Foreground="White"
+                    Click="btnBarberoTop_Click"/>
+
+                    </StackPanel>
+
+                </Grid>
+            </TabItem>
+        </TabControl>
+
+        <!-- Botón cerrar sesión -->
+        <Button x:Name="btnCerrarSesion" Grid.Row="2" 
+                Content="Cerrar Sesión" Width="140" Height="35"
+                HorizontalAlignment="Right" Margin="0,10"
+                Background="#CC6666" Foreground="White"
+                Click="btnCerrarSesion_Click"/>
+    </Grid>
+</Window>

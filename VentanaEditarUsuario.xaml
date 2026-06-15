@@ -1,0 +1,48 @@
+﻿<Window x:Class="ProyectoProgra3A.VentanaEditarUsuario"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Editar Usuario" Height="600" Width="500"
+        WindowStartupLocation="CenterOwner"
+        Background="#050a30">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="EDITAR USUARIO" FontSize="20" FontWeight="Bold" Foreground="#785D32" HorizontalAlignment="Center" Margin="0,0,0,20"/>
+
+        <TextBlock Grid.Row="1" Text="Usuario" Foreground="#CDB58E"/>
+        <TextBox x:Name="txtUsuario" Grid.Row="2" Height="35" Margin="0,5" Background="White" Foreground="Black"/>
+
+        <TextBlock Grid.Row="3" Text="Nombre Completo" Foreground="#CDB58E" Margin="0,10,0,0"/>
+        <TextBox x:Name="txtNombre" Grid.Row="4" Height="35" Margin="0,5" Background="White" Foreground="Black"/>
+
+        <TextBlock Grid.Row="5" Text="Email" Foreground="#CDB58E" Margin="0,10,0,0"/>
+        <TextBox x:Name="txtEmail" Grid.Row="6" Height="35" Margin="0,5" Background="White" Foreground="Black"/>
+
+        <TextBlock Grid.Row="7" Text="Teléfono" Foreground="#CDB58E" Margin="0,10,0,0"/>
+        <TextBox x:Name="txtTelefono" Grid.Row="8" Height="35" Margin="0,5" Background="White" Foreground="Black"/>
+
+        <TextBlock Grid.Row="9" Text="Rol" Foreground="#CDB58E" Margin="0,10,0,0"/>
+        <ComboBox x:Name="cmbRol" Grid.Row="10" Height="35" Margin="0,5" Background="White" Foreground="Black" DisplayMemberPath="NombreRol" SelectedValuePath="IdRol"/>
+
+        <CheckBox x:Name="chkActivo" Grid.Row="11" Content="Activo" Foreground="White" Margin="0,15"/>
+
+        <StackPanel Grid.Row="12" Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,20">
+            <Button x:Name="btnGuardar" Content="Guardar" Width="100" Height="35" Background="#785D32" Foreground="White" BorderThickness="0" Click="btnAceptar_Click"/>
+            <Button x:Name="btnCancelar" Content="Cancelar" Width="100" Height="35" Margin="10,0,0,0" Background="#CC6666" Foreground="White" BorderThickness="0" Click="btnCancelar_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

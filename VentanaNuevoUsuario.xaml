@@ -1,0 +1,35 @@
+﻿<Window x:Class="ProyectoProgra3A.VentanaNuevoUsuario"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Nuevo Usuario" Height="513" Width="450"
+        WindowStartupLocation="CenterScreen"
+        Background="#050a30">
+
+    <StackPanel Margin="20">
+        <TextBlock x:Name="lblTitulo" Text="CREAR USUARIO" 
+                   FontSize="18" FontWeight="Bold" 
+                   Foreground="#785d32" HorizontalAlignment="Center" Margin="0,0,0,20"/>
+
+        <TextBlock Text="Usuario" Foreground="#785d32"/>
+        <TextBox x:Name="txtUsuario" Height="35" Margin="0,5"/>
+
+        <TextBlock Foreground="#785d32" Margin="0,10,0,0"><Run Text="Contrase"/><Run Language="es-mx" Text="ñ"/><Run Text="a"/></TextBlock>
+        <PasswordBox x:Name="txtPassword" Height="35" Margin="0,5"/>
+
+        <TextBlock Text="Nombre Completo" Foreground="#785d32" Margin="0,10,0,0"/>
+        <TextBox x:Name="txtNombre" Height="35" Margin="0,5"/>
+
+        <TextBlock Text="Email" Foreground="#785d32" Margin="0,10,0,0"/>
+        <TextBox x:Name="txtEmail" Height="35" Margin="0,5"/>
+
+        <TextBlock Text="Teléfono" Foreground="#785d32" Margin="0,10,0,0"/>
+        <TextBox x:Name="txtTelefono" Height="35" Margin="0,5"/>
+
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,20">
+            <Button x:Name="btnGuardar" Content="Guardar" Width="100" Height="35" 
+                    Background="#785d32" Foreground="White" Click="btnGuardar_Click"/>
+            <Button x:Name="btnCancelar" Content="Cancelar" Width="100" Height="35" 
+                    Background="#d71d1f" Foreground="White" Click="btnCancelar_Click" Margin="10,0,0,0"/>
+        </StackPanel>
+    </StackPanel>
+</Window>

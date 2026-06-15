@@ -1,0 +1,432 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{48AAFE4C-17B5-4881-A52D-77EF1015F877}|ProyectoProgra3A.csproj|C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\wincliente.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48AAFE4C-17B5-4881-A52D-77EF1015F877}|ProyectoProgra3A.csproj|solutionrelative:wincliente.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48AAFE4C-17B5-4881-A52D-77EF1015F877}|ProyectoProgra3A.csproj|c:\\users\\noe12\\source\\repos\\proyectoprogra3a\\barberiadataset.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}",
+      "RelativeMoniker": "D:0:0:{48AAFE4C-17B5-4881-A52D-77EF1015F877}|ProyectoProgra3A.csproj|solutionrelative:barberiadataset.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48AAFE4C-17B5-4881-A52D-77EF1015F877}|ProyectoProgra3A.csproj|C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48AAFE4C-17B5-4881-A52D-77EF1015F877}|ProyectoProgra3A.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48AAFE4C-17B5-4881-A52D-77EF1015F877}|ProyectoProgra3A.csproj|C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{48AAFE4C-17B5-4881-A52D-77EF1015F877}|ProyectoProgra3A.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48AAFE4C-17B5-4881-A52D-77EF1015F877}|ProyectoProgra3A.csproj|C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\wincliente.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{48AAFE4C-17B5-4881-A52D-77EF1015F877}|ProyectoProgra3A.csproj|solutionrelative:wincliente.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48AAFE4C-17B5-4881-A52D-77EF1015F877}|ProyectoProgra3A.csproj|C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\winadmindue\u00F1o.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48AAFE4C-17B5-4881-A52D-77EF1015F877}|ProyectoProgra3A.csproj|solutionrelative:winadmindue\u00F1o.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48AAFE4C-17B5-4881-A52D-77EF1015F877}|ProyectoProgra3A.csproj|C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\winadmindue\u00F1o.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{48AAFE4C-17B5-4881-A52D-77EF1015F877}|ProyectoProgra3A.csproj|solutionrelative:winadmindue\u00F1o.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48AAFE4C-17B5-4881-A52D-77EF1015F877}|ProyectoProgra3A.csproj|C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\winbarbero.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48AAFE4C-17B5-4881-A52D-77EF1015F877}|ProyectoProgra3A.csproj|solutionrelative:winbarbero.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48AAFE4C-17B5-4881-A52D-77EF1015F877}|ProyectoProgra3A.csproj|C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{48AAFE4C-17B5-4881-A52D-77EF1015F877}|ProyectoProgra3A.csproj|solutionrelative:app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48AAFE4C-17B5-4881-A52D-77EF1015F877}|ProyectoProgra3A.csproj|C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\winsignup.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48AAFE4C-17B5-4881-A52D-77EF1015F877}|ProyectoProgra3A.csproj|solutionrelative:winsignup.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48AAFE4C-17B5-4881-A52D-77EF1015F877}|ProyectoProgra3A.csproj|C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\winbarbero.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{48AAFE4C-17B5-4881-A52D-77EF1015F877}|ProyectoProgra3A.csproj|solutionrelative:winbarbero.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48AAFE4C-17B5-4881-A52D-77EF1015F877}|ProyectoProgra3A.csproj|C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\ventanaservicio.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{48AAFE4C-17B5-4881-A52D-77EF1015F877}|ProyectoProgra3A.csproj|solutionrelative:ventanaservicio.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48AAFE4C-17B5-4881-A52D-77EF1015F877}|ProyectoProgra3A.csproj|C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\ventananuevousuario.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48AAFE4C-17B5-4881-A52D-77EF1015F877}|ProyectoProgra3A.csproj|solutionrelative:ventananuevousuario.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48AAFE4C-17B5-4881-A52D-77EF1015F877}|ProyectoProgra3A.csproj|C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\ventananuevousuario.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{48AAFE4C-17B5-4881-A52D-77EF1015F877}|ProyectoProgra3A.csproj|solutionrelative:ventananuevousuario.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48AAFE4C-17B5-4881-A52D-77EF1015F877}|ProyectoProgra3A.csproj|C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\ventanaservicio.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48AAFE4C-17B5-4881-A52D-77EF1015F877}|ProyectoProgra3A.csproj|solutionrelative:ventanaservicio.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48AAFE4C-17B5-4881-A52D-77EF1015F877}|ProyectoProgra3A.csproj|C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{48AAFE4C-17B5-4881-A52D-77EF1015F877}|ProyectoProgra3A.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\noe12\\AppData\\Local\\Temp\\.vsdbgsrc\\924ab2d39517f550c4fc3ff58b0d690a724ca582e424cd89c95290699e5d48df\\Application.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\noe12\\AppData\\Local\\Temp\\.vsdbgsrc\\933a3106d484695a886167923e25095d0092d44a058a3d597cd32db1c0393a59\\Window.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48AAFE4C-17B5-4881-A52D-77EF1015F877}|ProyectoProgra3A.csproj|C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\winsignup.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{48AAFE4C-17B5-4881-A52D-77EF1015F877}|ProyectoProgra3A.csproj|solutionrelative:winsignup.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\ConfiguracionBarberia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ConfiguracionBarberia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\ConexionDB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ConexionDB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\ClassDiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ClassDiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\Cita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Cita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\Usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\Servicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Servicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\Rol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Rol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WinCliente.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\WinCliente.xaml.cs",
+              "RelativeDocumentMoniker": "WinCliente.xaml.cs",
+              "ToolTip": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\WinCliente.xaml.cs",
+              "RelativeToolTip": "WinCliente.xaml.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAmwEgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T16:26:24.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T15:10:16.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WinBarbero.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\WinBarbero.xaml.cs",
+              "RelativeDocumentMoniker": "WinBarbero.xaml.cs",
+              "ToolTip": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\WinBarbero.xaml.cs",
+              "RelativeToolTip": "WinBarbero.xaml.cs",
+              "ViewState": "AgIAAOYAAAAAAAAAAAAAAOYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T16:36:48.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WinAdminDue\u00F1o.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\WinAdminDue\u00F1o.xaml.cs",
+              "RelativeDocumentMoniker": "WinAdminDue\u00F1o.xaml.cs",
+              "ToolTip": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\WinAdminDue\u00F1o.xaml.cs",
+              "RelativeToolTip": "WinAdminDue\u00F1o.xaml.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAQwBMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T16:37:40.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "VentanaServicio.xaml",
+              "DocumentMoniker": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\VentanaServicio.xaml",
+              "RelativeDocumentMoniker": "VentanaServicio.xaml",
+              "ToolTip": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\VentanaServicio.xaml",
+              "RelativeToolTip": "VentanaServicio.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-04T04:54:25.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-06-03T16:35:54.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WinSignUp.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\WinSignUp.xaml.cs",
+              "RelativeDocumentMoniker": "WinSignUp.xaml.cs",
+              "ToolTip": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\WinSignUp.xaml.cs",
+              "RelativeToolTip": "WinSignUp.xaml.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAgwEkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T15:17:38.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-27T15:10:17.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BarberiaDataSet.xsd",
+              "DocumentMoniker": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\BarberiaDataSet.xsd",
+              "RelativeDocumentMoniker": "BarberiaDataSet.xsd",
+              "ToolTip": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\BarberiaDataSet.xsd",
+              "RelativeToolTip": "BarberiaDataSet.xsd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003579|",
+              "WhenOpened": "2026-06-15T02:01:50.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WinCliente.xaml",
+              "DocumentMoniker": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\WinCliente.xaml",
+              "RelativeDocumentMoniker": "WinCliente.xaml",
+              "ToolTip": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\WinCliente.xaml",
+              "RelativeToolTip": "WinCliente.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-03T16:25:45.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WinAdminDue\u00F1o.xaml",
+              "DocumentMoniker": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\WinAdminDue\u00F1o.xaml",
+              "RelativeDocumentMoniker": "WinAdminDue\u00F1o.xaml",
+              "ToolTip": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\WinAdminDue\u00F1o.xaml",
+              "RelativeToolTip": "WinAdminDue\u00F1o.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-03T16:37:30.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WinBarbero.xaml",
+              "DocumentMoniker": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\WinBarbero.xaml",
+              "RelativeDocumentMoniker": "WinBarbero.xaml",
+              "ToolTip": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\WinBarbero.xaml",
+              "RelativeToolTip": "WinBarbero.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-03T16:36:32.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "VentanaNuevoUsuario.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\VentanaNuevoUsuario.xaml.cs",
+              "RelativeDocumentMoniker": "VentanaNuevoUsuario.xaml.cs",
+              "ToolTip": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\VentanaNuevoUsuario.xaml.cs",
+              "RelativeToolTip": "VentanaNuevoUsuario.xaml.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAgwD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T04:54:00.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "VentanaNuevoUsuario.xaml",
+              "DocumentMoniker": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\VentanaNuevoUsuario.xaml",
+              "RelativeDocumentMoniker": "VentanaNuevoUsuario.xaml",
+              "ToolTip": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\VentanaNuevoUsuario.xaml",
+              "RelativeToolTip": "VentanaNuevoUsuario.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-04T04:53:37.615Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Cita.cs",
+              "DocumentMoniker": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\Cita.cs",
+              "RelativeDocumentMoniker": "Cita.cs",
+              "ToolTip": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\Cita.cs",
+              "RelativeToolTip": "Cita.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T16:34:34.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ConfiguracionBarberia.cs",
+              "DocumentMoniker": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\ConfiguracionBarberia.cs",
+              "RelativeDocumentMoniker": "ConfiguracionBarberia.cs",
+              "ToolTip": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\ConfiguracionBarberia.cs",
+              "RelativeToolTip": "ConfiguracionBarberia.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T16:27:37.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\Usuario.cs",
+              "RelativeDocumentMoniker": "Usuario.cs",
+              "ToolTip": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\Usuario.cs",
+              "RelativeToolTip": "Usuario.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T15:12:57.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ConexionDB.cs",
+              "DocumentMoniker": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\ConexionDB.cs",
+              "RelativeDocumentMoniker": "ConexionDB.cs",
+              "ToolTip": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\ConexionDB.cs",
+              "RelativeToolTip": "ConexionDB.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T16:18:52.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "VentanaServicio.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\VentanaServicio.xaml.cs",
+              "RelativeDocumentMoniker": "VentanaServicio.xaml.cs",
+              "ToolTip": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\VentanaServicio.xaml.cs",
+              "RelativeToolTip": "VentanaServicio.xaml.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAQwFwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T04:54:41.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Servicio.cs",
+              "DocumentMoniker": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\Servicio.cs",
+              "RelativeDocumentMoniker": "Servicio.cs",
+              "ToolTip": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\Servicio.cs",
+              "RelativeToolTip": "Servicio.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T16:20:46.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ClassDiagram1.cd",
+              "DocumentMoniker": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\ClassDiagram1.cd",
+              "RelativeDocumentMoniker": "ClassDiagram1.cd",
+              "ToolTip": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\ClassDiagram1.cd",
+              "RelativeToolTip": "ClassDiagram1.cd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000463|",
+              "WhenOpened": "2026-06-06T00:23:09.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-27T15:25:18.517Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Rol.cs",
+              "DocumentMoniker": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\Rol.cs",
+              "RelativeDocumentMoniker": "Rol.cs",
+              "ToolTip": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\Rol.cs",
+              "RelativeToolTip": "Rol.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T16:20:18.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Application.cs",
+              "DocumentMoniker": "C:\\Users\\noe12\\AppData\\Local\\Temp\\.vsdbgsrc\\924ab2d39517f550c4fc3ff58b0d690a724ca582e424cd89c95290699e5d48df\\Application.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\924ab2d39517f550c4fc3ff58b0d690a724ca582e424cd89c95290699e5d48df\\Application.cs",
+              "ToolTip": "C:\\Users\\noe12\\AppData\\Local\\Temp\\.vsdbgsrc\\924ab2d39517f550c4fc3ff58b0d690a724ca582e424cd89c95290699e5d48df\\Application.cs",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\924ab2d39517f550c4fc3ff58b0d690a724ca582e424cd89c95290699e5d48df\\Application.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T16:40:49.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "WinSignUp.xaml",
+              "DocumentMoniker": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\WinSignUp.xaml",
+              "RelativeDocumentMoniker": "WinSignUp.xaml",
+              "ToolTip": "C:\\Users\\noe12\\source\\repos\\ProyectoProgra3A\\WinSignUp.xaml",
+              "RelativeToolTip": "WinSignUp.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-27T15:12:38.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Window.cs",
+              "DocumentMoniker": "C:\\Users\\noe12\\AppData\\Local\\Temp\\.vsdbgsrc\\933a3106d484695a886167923e25095d0092d44a058a3d597cd32db1c0393a59\\Window.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\933a3106d484695a886167923e25095d0092d44a058a3d597cd32db1c0393a59\\Window.cs",
+              "ToolTip": "C:\\Users\\noe12\\AppData\\Local\\Temp\\.vsdbgsrc\\933a3106d484695a886167923e25095d0092d44a058a3d597cd32db1c0393a59\\Window.cs",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\933a3106d484695a886167923e25095d0092d44a058a3d597cd32db1c0393a59\\Window.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T18:42:56.663Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
